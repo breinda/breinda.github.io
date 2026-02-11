@@ -163,8 +163,12 @@ ul {
 }
 
 #technology-other {
-    font-weight: 600;
+    /* font-weight: 600; */
     text-wrap: balance;
+}
+
+.semi-bold {
+    font-weight: 600;
 }
 
 .two-sections {
