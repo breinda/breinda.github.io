@@ -90,7 +90,6 @@ h1 {
     margin-top: 0.85rem;
     margin-right: 0.85rem;
 
-    display: block;
     margin-left: auto;
 
     width: 2.5rem;
@@ -100,6 +99,9 @@ h1 {
 #moon-svg {
     display: block;
     fill: var(--purple);
+    position: fixed;
+    width: 2.5rem;
+    z-index: 1;
 }
 
 .semibold-text {
