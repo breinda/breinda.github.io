@@ -96,12 +96,15 @@ h1 {
     height: 2.5rem;
 }
 
-#moon-svg {
-    display: block;
-    fill: var(--purple);
+.style-switcher-svg {
     position: fixed;
     width: 2.5rem;
     z-index: 1;
+}
+
+#moon-svg {
+    display: block;
+    fill: var(--purple);
 }
 
 .semibold-text {

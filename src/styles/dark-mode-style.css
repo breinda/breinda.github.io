@@ -10,9 +10,6 @@
 #sun-svg {
     display: none;
     fill: var(--off-white);
-    position: fixed;
-    width: 2.5rem;
-    z-index: 1;
 }
 
 .dark-mode #gradient-bg {
