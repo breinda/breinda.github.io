@@ -12,7 +12,7 @@
     fill: var(--off-white);
 }
 
-.dark-mode #gradient-bg {
+.dark-mode {
     /* fallback */
     background: var(--dark-purple);
     background: -webkit-linear-gradient(180deg, var(--dark-purple) 0%, var(--dark-purple) 50%, var(--dark-purple-gradient) 100%);
