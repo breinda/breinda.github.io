@@ -1,8 +1,10 @@
 :root {
     --cream: #FAF4EC;
+    --cream-gradient: #EFDDC4;
     --petrol-blue: #276983;
     --purple: #585379;
     --salmon: #D7827D;
+    --black: #000000;
 }
 
 html {
@@ -18,9 +20,29 @@ body, button {
 
 body {
     font-size: 1.3rem;
-    background: var(--cream);
+    background: var(--black);
     margin: 0;
     padding: 0;
+}
+
+#gradient-bg {
+    /* fallback */
+    background: var(--cream);
+    background: -webkit-linear-gradient(180deg, var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    background: -moz-linear-gradient(180deg,var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    background: linear-gradient(180deg,var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(
+        startColorstr=var(--cream),
+        endColorstr=var(--cream-gradient),
+        GradientType=0
+    );
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
 }
 
 h1 {
