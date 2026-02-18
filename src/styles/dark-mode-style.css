@@ -2,6 +2,7 @@
 :root {
     --off-white: #DFDDF4;
     --dark-purple: #252135;
+    --dark-purple-gradient: #3B3554;
     --light-salmon: #EB9A97;
     --light-purple: #C4A7E6;
 }
@@ -12,7 +13,16 @@
 }
 
 .dark-mode {
+    /* fallback */
     background: var(--dark-purple);
+    background: -webkit-linear-gradient(180deg, var(--dark-purple) 0%, var(--dark-purple) 50%, var(--dark-purple-gradient) 100%);
+    background: -moz-linear-gradient(180deg, var(--dark-purple) 0%, var(--dark-purple) 50%, var(--dark-purple-gradient) 100%);
+    background: linear-gradient(180deg, var(--dark-purple) 0%, var(--dark-purple) 50%, var(--dark-purple-gradient) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(
+        startColorstr=var(--dark-purple),
+        endColorstr=var(--dark-purple-gradient),
+        GradientType=0
+    );
 }
 
 .dark-mode h1 {

@@ -1,13 +1,16 @@
 :root {
     --cream: #FAF4EC;
+    --cream-gradient: #EFDDC4;
     --petrol-blue: #276983;
     --purple: #585379;
     --salmon: #D7827D;
+    --black: #000000;
 }
 
 html {
     -webkit-text-size-adjust: 100%;
     font-size: 12px;
+    background: var(--black);
 }
 
 body, button {
@@ -18,9 +21,29 @@ body, button {
 
 body {
     font-size: 1.3rem;
-    background: var(--cream);
     margin: 0;
     padding: 0;
+
+    /*
+        100vh is !== window height on mobile safari, apparently.
+        this makes the page scroll a little, even when it should not scroll at all.
+
+        dvh apparently can have.. issues with resizing of content when scrolling,
+        but we're scrolling so little it shouldn't REALLY matter
+        see: https://dev.to/frehner/css-vh-dvh-lvh-svh-and-vw-units-27k4
+        see: https://www.w3.org/TR/css-values-4/#dynamic-viewport-size
+    */
+    min-height: 100dvh;
+
+    background: var(--cream);
+    background: -webkit-linear-gradient(180deg, var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    background: -moz-linear-gradient(180deg,var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    background: linear-gradient(180deg,var(--cream) 0%, var(--cream) 50%, var(--cream-gradient) 100%);
+    filter: progid:DXImageTransform.Microsoft.gradient(
+        startColorstr=var(--cream),
+        endColorstr=var(--cream-gradient),
+        GradientType=0
+    );
 }
 
 h1 {
@@ -65,14 +88,20 @@ h1 {
 }
 
 #style-switcher {
-    margin-top: 0.85rem;
+    /* margin-top: 0.85rem; */
+    padding-top: 0.85rem;
     margin-right: 0.85rem;
 
-    display: block;
     margin-left: auto;
 
     width: 2.5rem;
     height: 2.5rem;
+}
+
+.style-switcher-svg {
+    position: fixed;
+    width: 2.5rem;
+    z-index: 1;
 }
 
 #moon-svg {
